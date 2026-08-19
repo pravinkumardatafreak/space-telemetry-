@@ -1,0 +1,17 @@
+{
+  "id": "pravinkumadatafreak/orbitalcomm-satellite-failure-prediction",
+  "title": "OrbitalComm Satellite Failure Prediction",
+  "code_file": "orbitalcomm-satellite-failure-prediction.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "false",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "orvile/satellite-telemetry-data-anomaly-prediction"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
